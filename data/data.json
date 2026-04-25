@@ -1,0 +1,143 @@
+{
+  "totalFunding": "$204.8B",
+  "activeProjects": "1,247",
+  "efficiencyRate": "58.3%",
+  "peopleReached": "342M",
+  "sectorPercentages": [32, 24, 18, 14, 12],
+  "efficiencyHistory": [52.1, 54.3, 56.8, 57.5, 58.3],
+  "regionalValues": [48.2, 32.5, 21.7, 18.3, 14.9],
+  "projects": [
+    {
+      "name": "Clean Water Initiative",
+      "region": "Ethiopia",
+      "sector": "WASH",
+      "fundingM": "42.5",
+      "impactScore": "94",
+      "status": "Active"
+    },
+    {
+      "name": "Girls' Education Fund",
+      "region": "Bangladesh",
+      "sector": "Education",
+      "fundingM": "28.3",
+      "impactScore": "91",
+      "status": "Active"
+    },
+    {
+      "name": "Agri-Resilience Program",
+      "region": "Kenya",
+      "sector": "Agriculture",
+      "fundingM": "35.7",
+      "impactScore": "88",
+      "status": "Active"
+    },
+    {
+      "name": "Rural Health Access",
+      "region": "Uganda",
+      "sector": "Health",
+      "fundingM": "53.1",
+      "impactScore": "85",
+      "status": "Active"
+    },
+    {
+      "name": "Solar Microgrids",
+      "region": "Rwanda",
+      "sector": "Energy",
+      "fundingM": "19.8",
+      "impactScore": "79",
+      "status": "Mid-term"
+    },
+    {
+      "name": "Digital Literacy for Youth",
+      "region": "Ghana",
+      "sector": "Education",
+      "fundingM": "12.4",
+      "impactScore": "82",
+      "status": "Active"
+    },
+    {
+      "name": "Maternal Health Program",
+      "region": "Nepal",
+      "sector": "Health",
+      "fundingM": "24.6",
+      "impactScore": "89",
+      "status": "Active"
+    },
+    {
+      "name": "Refugee Support Initiative",
+      "region": "Jordan",
+      "sector": "Humanitarian",
+      "fundingM": "31.2",
+      "impactScore": "76",
+      "status": "Active"
+    },
+    {
+      "name": "Climate Adaptation Fund",
+      "region": "Vietnam",
+      "sector": "Environment",
+      "fundingM": "27.8",
+      "impactScore": "83",
+      "status": "Active"
+    },
+    {
+      "name": "Governance & Anti-Corruption",
+      "region": "Sierra Leone",
+      "sector": "Governance",
+      "fundingM": "15.3",
+      "impactScore": "71",
+      "status": "Pending"
+    },
+    {
+      "name": "Nutrition for Children",
+      "region": "Madagascar",
+      "sector": "Health",
+      "fundingM": "18.9",
+      "impactScore": "87",
+      "status": "Active"
+    },
+    {
+      "name": "Women's Economic Empowerment",
+      "region": "India",
+      "sector": "Gender Equality",
+      "fundingM": "22.4",
+      "impactScore": "90",
+      "status": "Active"
+    }
+  ],
+  "sdgProgress": [
+    { "goal": "No Poverty", "percentage": 64 },
+    { "goal": "Zero Hunger", "percentage": 58 },
+    { "goal": "Quality Education", "percentage": 52 },
+    { "goal": "Clean Water", "percentage": 67 },
+    { "goal": "Climate Action", "percentage": 48 },
+    { "goal": "Good Health", "percentage": 68 },
+    { "goal": "Gender Equality", "percentage": 45 }
+  ],
+  "regionalBreakdown": [
+    { "region": "Sub-Saharan Africa", "fundingBillion": 48.2, "effectiveness": 56, "projectCount": 342 },
+    { "region": "South Asia", "fundingBillion": 32.5, "effectiveness": 61, "projectCount": 278 },
+    { "region": "Latin America", "fundingBillion": 21.7, "effectiveness": 59, "projectCount": 189 },
+    { "region": "Middle East", "fundingBillion": 18.3, "effectiveness": 52, "projectCount": 156 },
+    { "region": "East Asia & Pacific", "fundingBillion": 14.9, "effectiveness": 67, "projectCount": 142 }
+  ],
+  "topDonors": [
+    { "name": "World Bank", "amountBillion": 62.4, "share": "30.5%" },
+    { "name": "USAID", "amountBillion": 40.1, "share": "19.6%" },
+    { "name": "EU Institutions", "amountBillion": 16.8, "share": "8.2%" },
+    { "name": "Bill & Melinda Gates Fdn", "amountBillion": 7.2, "share": "3.5%" },
+    { "name": "Gavi", "amountBillion": 5.4, "share": "2.6%" }
+  ],
+  "problemStats": [
+    { "label": "Aid never reaches intended communities", "value": "70%", "trend": "high" },
+    { "label": "Lost annually to fragmentation", "value": "$160B+", "trend": "critical" },
+    { "label": "Average delay from pledge to implementation", "value": "2-5 yrs", "trend": "moderate" },
+    { "label": "Projects meeting original objectives", "value": "41%", "trend": "low" }
+  ],
+  "solutions": [
+    { "name": "Integrated Digital Infrastructure", "status": "Pilot ready", "impact": "35% efficiency gain" },
+    { "name": "AI-Driven Resource Allocation", "status": "Emerging", "impact": "35% waste reduction" },
+    { "name": "Community Feedback Loops", "status": "Scalable", "impact": "28% satisfaction increase" }
+  ],
+  "lastUpdated": "2026-04-23T10:30:00Z",
+  "notes": "Data represents aggregated ODA flows and project-level impact estimates from 2025-2026. Sector percentages reflect core development sectors."
+}
